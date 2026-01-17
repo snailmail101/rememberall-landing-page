@@ -80,7 +80,7 @@ export default function Home() {
                 Join the Waitlist
               </button>
               <p className="mt-4 text-white opacity-90 text-sm">
-                Launching in the App Store in 8 weeks
+                Launching soon
               </p>
             </div>
             <div className="flex justify-center">
